@@ -1,0 +1,6 @@
+node_modules
+out
+voice/*.wav
+voice/*.mp3
+*.log
+.impeccable
